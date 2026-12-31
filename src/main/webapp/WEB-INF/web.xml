@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         id="WebApp_ID" version="6.0">
+
+  <display-name>NombreMystere</display-name>
+
+  <!--
+    La servlet JeuServlet est déclarée par annotation (@WebServlet("/jeu")).
+    Les vues jeu.jsp et felicitations.jsp sont placées sous WEB-INF/views :
+    elles ne sont accessibles que par forward depuis la servlet.
+  -->
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+
+  <session-config>
+    <session-timeout>30</session-timeout>
+  </session-config>
+</web-app>
